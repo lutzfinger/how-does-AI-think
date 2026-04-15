@@ -1,0 +1,80 @@
+{
+  "contacts": [
+    {
+      "name": "Johnny Depp",
+      "email": "johnny@depp.com",
+      "source": "known_contacts"
+    },
+    {
+      "name": "Maya Chen",
+      "email": "maya.chen@example.com",
+      "source": "known_contacts"
+    },
+    {
+      "name": "Elias Romero",
+      "email": "elias.romero@example.com",
+      "source": "known_contacts"
+    },
+    {
+      "name": "Nina Patel",
+      "email": "nina.patel@example.com",
+      "source": "known_contacts"
+    },
+    {
+      "name": "Oscar Bennett",
+      "email": "oscar.bennett@example.com",
+      "source": "known_contacts"
+    },
+    {
+      "name": "Leah Fischer",
+      "email": "leah.fischer@example.com",
+      "source": "known_contacts"
+    }
+  ],
+  "recent_emails": [
+    {
+      "name": "Johnny Depp",
+      "email": "johnny@depp.com",
+      "subject": "Coffee next week",
+      "timestamp": "2026-04-03"
+    }
+  ],
+  "meeting_history": [
+    {
+      "name": "Johnny Depp",
+      "email": "johnny@depp.com",
+      "title": "Coffee catch-up",
+      "last_meeting": "2025-11-18"
+    },
+    {
+      "name": "Maya Chen",
+      "email": "maya.chen@example.com",
+      "title": "Quarterly planning sync",
+      "last_meeting": "2026-02-11"
+    },
+    {
+      "name": "Elias Romero",
+      "email": "elias.romero@example.com",
+      "title": "Design review",
+      "last_meeting": "2026-01-24"
+    },
+    {
+      "name": "Nina Patel",
+      "email": "nina.patel@example.com",
+      "title": "Partnership check-in",
+      "last_meeting": "2025-12-09"
+    },
+    {
+      "name": "Oscar Bennett",
+      "email": "oscar.bennett@example.com",
+      "title": "Budget discussion",
+      "last_meeting": "2026-03-03"
+    },
+    {
+      "name": "Leah Fischer",
+      "email": "leah.fischer@example.com",
+      "title": "Hiring debrief",
+      "last_meeting": "2026-02-27"
+    }
+  ]
+}
