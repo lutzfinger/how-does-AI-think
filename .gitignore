@@ -2,3 +2,4 @@
 __pycache__/
 .streamlit/
 central_memory_store.json
+.DS_Store
